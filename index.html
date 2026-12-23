@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stillup · status pages, read once a day</title>
+<meta name="description" content="Ten developer services, read from their own public status pages once a day: the current status, the incidents each one logged in the last 30 days, and the time those incidents cover.">
+<meta name="color-scheme" content="light">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap">
+  <a class="wordmark" href="#/">STILLUP<span>.</span></a>
+  <p class="meta">status pages, read once a day</p>
+</header>
+
+<main class="wrap" id="app">
+  <p class="loading" id="loading">Reading the last snapshot&hellip;</p>
+  <div id="view" hidden></div>
+</main>
+
+<footer class="wrap">
+  <p class="credit">A project by Sandeep Sagar</p>
+  <p class="fine">Every number is read from the service's own public status page. Nothing here is an official uptime figure.</p>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>
