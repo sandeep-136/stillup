@@ -3,6 +3,11 @@ name: refresh status
 on:
   schedule:
     - cron: "0 3 * * *"   # 08:30 IST
+  push:
+    branches: [main]
+    paths-ignore:
+      - "data/**"
+      - "api/**"
   workflow_dispatch:
 
 permissions:
