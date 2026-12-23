@@ -8,6 +8,7 @@ const esc = (value) =>
 const num = (value) => Number(value || 0).toLocaleString("en-IN");
 const mins = (value) => {
   const m = Math.round(Number(value) || 0);
+  if (m < 1) return "under a minute";
   if (m < 60) return `${m} min`;
   const h = m / 60;
   if (h < 48) return `${h.toFixed(h < 10 ? 1 : 0)} h`;
