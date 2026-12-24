@@ -36,7 +36,9 @@ jobs:
           git add api/v1/status.json data/history
           if git diff --cached --quiet; then
             echo "nothing changed"
-          else
-            git commit -m "chore: refresh status snapshot"
-            git push
+            exit 0
           fi
+          git commit -m "chore: refresh status snapshot"
+          # Another push may have landed while this job was reading the pages.
+          git pull --rebase --autostash origin main
+          git push
